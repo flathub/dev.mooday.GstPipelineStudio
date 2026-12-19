@@ -44,8 +44,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://download.gnome.org/sources/vte/0.84/vte-0.84.1.tar.xz",
-          "sha256": "aca1caa8478aebcdbb1d67897fb3511eb7601debae6810e16a15b6fa25f31ac8",
+          "url": "https://download.gnome.org/sources/vte/0.84/vte-0.84.3.tar.xz",
+          "sha256": "eb3cfccf16d394956ab3f339115aa20b0c736ffbd279daf980a660deb70f985d",
           "x-checker-data": {
             "type": "gnome",
             "name": "vte",
@@ -60,8 +60,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://gitlab.freedesktop.org/api/v4/projects/12908/packages/generic/gst-pipeline-studio/0.7.3/gst-pipeline-studio-0.7.3.tar.xz",
-          "sha256": "60edf4883a8f032ea36b79d73bbb8a79ae5b77d5bdd6f263b0204178454728de",
+          "url": "https://gitlab.freedesktop.org/api/v4/projects/12908/packages/generic/gst-pipeline-studio/0.8.0/gst-pipeline-studio-0.8.0.tar.xz",
+          "sha256": "5699204b8d712554fcad22ced3861f2eab90b22d9bd5d73e995eaa4008e435ea",
           "x-checker-data": {
             "type": "json",
             "url": "https://gitlab.freedesktop.org/api/v4/projects/12908/releases/permalink/latest",
